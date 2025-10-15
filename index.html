@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menu</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.6.1/firebase-firestore-compat.js"></script>
+    <script src="config.js"></script>
+</head>
+
+<body>
+    <div class="menu-container">
+        <img src="assets/img/bg.png" alt="Menu" class="menu-image">
+
+        <div class="menu-areas">
+            <a href="#" class="menu-area like">
+                <img src="assets/img/like.png" alt="Like & Retweet" width="180px">
+            </a>
+
+            <div class="menu-area checkbox">
+                <input type="checkbox" id="likeRetweetCheck" class="custom-checkbox">
+                <label for="likeRetweetCheck">I HAVE LIKE AND RETWEET THE POST</label>
+            </div>
+
+            <div class="menu-area input-x-username">
+                <input type="text" id="usernameInput" placeholder="ENTER YOUR X @USERNAME" class="custom-input">
+            </div>
+
+            <div class="menu-area input-sol-wallet">
+                <input type="text" id="walletInput" placeholder="YOUR SOL WALLET ADDRESS" class="custom-input">
+            </div>
+
+            <button type="button" class="menu-area submit" id="submitButton">
+                <img src="assets/img/submit.png" alt="Submit" width="200px">
+            </button>
+
+            <div class="menu-area logo">
+                <img src="assets/img/logo.png" alt="Logo Roku" width="150px">
+            </div>
+
+            <div class="menu-area built-for-speed">
+                <p>BUILT FOR SPEED</p>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
